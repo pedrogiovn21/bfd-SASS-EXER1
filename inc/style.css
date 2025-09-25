@@ -1,0 +1,56 @@
+main #containerGenero .generoBtn button, header ul li button {
+  border: 1px solid #000;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+main #containerGenero .generoBtn button:hover, header ul li button:hover {
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+body {
+  background: #3267a5;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  background: #092749;
+  justify-content: space-around;
+  align-items: center;
+}
+header ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+header ul li {
+  justify-content: space-between;
+}
+header ul li button {
+  background-color: #3267a5;
+}
+main {
+  display: flex;
+  justify-content: center;
+  grid-template-columns: 1fr;
+}
+main #containerGenero {
+  display: grid;
+  align-items: center;
+  text-align: center;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  justify-content: space-between;
+  list-style: none;
+  width: 100vw;
+}
+main #containerGenero .generoBtn {
+  margin: 10px;
+}
+main #containerGenero .generoBtn button {
+  background-color: #092749;
+  width: 15vw;
+}
+
+/*# sourceMappingURL=style.css.map */
